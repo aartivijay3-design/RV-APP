@@ -27541,6 +27541,14 @@
       "language": "de",
       "text": "Das Uga Chena Huts liegt direkt an den sandigen Küsten des Yala-Nationalparks und fügt sich nahtlos in die umgebende Natur aus Dünen und Buschland ein. Die Anlage umfasst 18 luxuriöse, freistehende Kabinen, die jeweils mit einem eigenen kleinen Pool und einer privaten Holzterrasse ausgestattet sind. Im Hauptrestaurant Basses wird eine raffinierte Fusion aus sri-lankischer und internationaler Küche serviert, während das Spa mit wohltuenden Wellnessanwendungen im Einklang mit der Natur entspannt. Damit ist die Unterkunft der ideale Ausgangspunkt, um die Wildnis des Yala-Nationalparks zu erkunden und gleichzeitig luxuriöse Privatsphäre zu genießen.",
       "hotel_name": "Uga Chena Huts"
+    },
+    {
+      "type": "hotel",
+      "destination": "Sri Lanka",
+      "source_file": "Manuell hinzugefügt (Datenbank-Tab)",
+      "language": "de",
+      "text": "Das Fort Bazaar liegt im Herzen der historischen Festung von Galle und ist in einem sorgfältig restaurierten Kaufmannshaus aus dem 17. Jahrhundert untergebracht. Das Boutiquehotel vereint traditionelle Architektur mit modernem Komfort und verfügt über lediglich 18 Zimmer und Suiten. Im hoteleigenen Restaurant „Church Street Social“ genießen Sie eine feine Fusion aus sri-lankischen und internationalen Gerichten. Ein intimer Innenhof und ein kleiner Pool bieten zudem ruhige Rückzugsorte nach einem Spaziergang durch die historischen Gassen der Stadt. Damit ist das Hotel der ideale Ausgangspunkt, um das UNESCO-Welterbe von Galle zu Fuß zu erkunden.",
+      "hotel_name": "Fort Bazar"
     }
   ]
 }
