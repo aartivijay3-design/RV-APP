@@ -27501,6 +27501,14 @@
       "language": "de",
       "text": "Das Levin Iglut Golden Crown liegt auf einem Berg in der Nähe des Skigebiets Levi und bietet sehr komfortable Glas-Iglus mit Panoramablick auf die arktische Landschaft. Jedes Superior Igloo ist mit einer beheizten Glasdecke ausgestattet, die einen ungestörten Blick auf den Himmel und die Nordlichter ermöglicht. Die Iglus bieten zudem eine kleine Küchenzeile und ein eigenes Bad. Für eine unvergessliche Nacht unter dem Sternenhimmel Lapplands ist dieses Hotel eine sehr gute Wahl. Eine Halbpension (drei Gänge Menü) kann optional hinzubestellt werden.",
       "hotel_name": "Levin Iglut Golden Crown"
+    },
+    {
+      "type": "hotel",
+      "destination": "Sri Lanka",
+      "source_file": "Manuell hinzugefügt (Datenbank-Tab)",
+      "language": "de",
+      "text": "Das Wallawwa liegt in Kotugoda und ist ein historisches Landgut aus dem 18. Jahrhundert, das von dem Architekten Channa Daswatte in ein exklusives Boutique-Hotel verwandelt wurde. Das Haus verbindet auf gelungene Weise koloniale Architektur mit modernem Design und bietet 18 individuell gestaltete Zimmer und Suiten, darunter großzügige Familien-Suiten. Im hauseigenen Restaurant Garden Room werden Gerichte aus lokal angebauten Zutaten serviert, während das Vinodana Spa ganzheitliche Wellness-Anwendungen anbietet. Die Kombination aus historischem Erbe, tropischen Gärten und der Nähe zum Flughafen macht es zum idealen Startpunkt für eine Reise durch Sri Lanka.",
+      "hotel_name": "Wallawwa"
     }
   ]
 }
