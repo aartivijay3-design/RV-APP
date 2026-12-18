@@ -27525,6 +27525,14 @@
       "language": "de",
       "text": "Das Kalkudah Beach House liegt direkt an der unberührten Ostküste Sri Lankas im ruhigen Küstenort Kalkudah und gehört zu der renommierten Hotelgruppe Teardrop Hotels. Das kleine, exklusive Anwesen besticht durch seine private Atmosphäre und bietet großzügige Suiten, die im eleganten, tropischen Design gestaltet sind. Gäste schätzen die Kombination aus direktem Strandzugang, exzellentem Service und der entspannten, zurückgezogenen Lage abseits der großen Touristenpfade. Damit ist das Hotel der ideale Ausgangspunkt, um nach ereignisreichen Tagen die ruhigen Strände und die Kultur der Ostküste zu genießen.",
       "hotel_name": "Kalkudah Beach House"
+    },
+    {
+      "type": "hotel",
+      "destination": "Sri Lanka",
+      "source_file": "Manuell hinzugefügt (Datenbank-Tab)",
+      "language": "de",
+      "text": "Das Nine Skies Bungalow liegt eingebettet in die saftig grünen Teeplantagen unweit des Bahnhofs von Demodara und empfängt seine Gäste in einem historischen, liebevoll restaurierten Teepflanzer-Bungalow aus der Kolonialzeit. Das exklusive Anwesen verfügt über nur wenige individuell gestaltete Zimmer, die traditionellen Charme mit modernem Luxus verbinden. Ein großzügiger Pool im weitläufigen Garten bietet einen herrlichen Ausblick auf das umliegende Hochland, während das hauseigene Restaurant auf lokale und internationale Spezialitäten setzt. Mit seiner intimen Atmosphäre und dem persönlichen Butlerservice ist das Bungalow der ideale Ausgangspunkt, um die Teeplantagen und die Berglandschaft von Ella in aller Ruhe zu entdecken.",
+      "hotel_name": "Nine Skies Bungalow"
     }
   ]
 }
